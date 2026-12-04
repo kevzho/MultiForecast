@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "artifactVersion": "2026.1",
-  "generatedAt": "2026-12-04T16:43:34.917699+00:00",
+  "generatedAt": "2026-12-04T18:34:30.447656+00:00",
   "leagues": [
     {
       "id": "premier_league",
@@ -14,7 +14,7 @@
       "expectedTeams": 20,
       "status": "ready",
       "dataUrl": "/data/premier_league.json",
-      "generatedAt": "2026-12-04T16:43:38.571055+00:00",
+      "generatedAt": "2026-12-04T18:34:44.539693+00:00",
       "note": "Cup winners and UEFA performance places can change the final allocation."
     },
     {
@@ -28,7 +28,7 @@
       "expectedTeams": 20,
       "status": "ready",
       "dataUrl": "/data/serie_a.json",
-      "generatedAt": "2026-12-04T16:43:42.369853+00:00",
+      "generatedAt": "2026-12-04T18:35:02.881365+00:00",
       "note": "Title and relegation ties may require a playoff; cup winners and UEFA performance places can change the allocation."
     },
     {
@@ -42,7 +42,7 @@
       "expectedTeams": 18,
       "status": "ready",
       "dataUrl": "/data/ligue_1.json",
-      "generatedAt": "2026-12-04T16:43:46.412080+00:00",
+      "generatedAt": "2026-12-04T18:35:20.061278+00:00",
       "note": "Cup winners and UEFA performance places can change the final allocation."
     },
     {
@@ -56,7 +56,7 @@
       "expectedTeams": 20,
       "status": "ready",
       "dataUrl": "/data/la_liga.json",
-      "generatedAt": "2026-12-04T16:43:50.479345+00:00",
+      "generatedAt": "2026-12-04T18:35:38.397393+00:00",
       "note": "Cup winners and UEFA performance places can change the final allocation."
     },
     {
@@ -70,7 +70,7 @@
       "expectedTeams": 18,
       "status": "ready",
       "dataUrl": "/data/bundesliga.json",
-      "generatedAt": "2026-12-04T16:43:54.296619+00:00",
+      "generatedAt": "2026-12-04T18:35:54.554332+00:00",
       "note": "Cup winners and UEFA performance places can change the final allocation."
     }
   ],
@@ -85,7 +85,7 @@
     "expectedTeams": 48,
     "status": "ready",
     "dataUrl": "/data/world-cup-2026.json",
-    "generatedAt": "2026-12-03T12:14:41.263437+00:00",
+    "generatedAt": "2026-12-04T18:36:23.688564+00:00",
     "note": "48-team group and knockout forecast."
   }
 }
