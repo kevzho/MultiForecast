@@ -13,11 +13,11 @@
     "code": "D1"
   },
   "season": "2026/27",
-  "generatedAt": "2026-12-06T18:28:00.571110+00:00",
+  "generatedAt": "2026-12-06T20:21:01.965399+00:00",
   "model": {
     "name": "dixon_coles",
     "version": "2026.1",
-    "simulations": 5000,
+    "simulations": 500,
     "trainedThrough": "2026-11-29"
   },
   "coverage": {
@@ -37,18 +37,18 @@
       "played": 3,
       "points": 9,
       "goalDifference": 9,
-      "expectedPoints": 85.624,
-      "expectedPosition": 1.4220000000000002,
-      "titleProbability": 0.675,
-      "championsLeagueProbability": 0.9982,
+      "expectedPoints": 85.374,
+      "expectedPosition": 1.448,
+      "titleProbability": 0.67,
+      "championsLeagueProbability": 0.996,
       "relegationProbability": 0.0,
       "positionProbabilities": [
-        0.675,
-        0.2414,
-        0.0722,
-        0.0096,
-        0.0016,
-        0.0002,
+        0.67,
+        0.234,
+        0.078,
+        0.014,
+        0.004,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -73,18 +73,18 @@
       "played": 3,
       "points": 7,
       "goalDifference": 6,
-      "expectedPoints": 80.5608,
-      "expectedPosition": 2.1538,
-      "titleProbability": 0.2364,
-      "championsLeagueProbability": 0.9882,
+      "expectedPoints": 80.152,
+      "expectedPosition": 2.2199999999999998,
+      "titleProbability": 0.216,
+      "championsLeagueProbability": 0.986,
       "relegationProbability": 0.0,
       "positionProbabilities": [
-        0.2364,
-        0.4484,
-        0.2536,
-        0.0498,
-        0.0102,
-        0.0016,
+        0.216,
+        0.426,
+        0.298,
+        0.046,
+        0.01,
+        0.004,
         0.0,
         0.0,
         0.0,
@@ -109,18 +109,18 @@
       "played": 7,
       "points": 15,
       "goalDifference": 11,
-      "expectedPoints": 77.1722,
-      "expectedPosition": 2.7408,
-      "titleProbability": 0.082,
-      "championsLeagueProbability": 0.973,
+      "expectedPoints": 77.458,
+      "expectedPosition": 2.688,
+      "titleProbability": 0.11,
+      "championsLeagueProbability": 0.954,
       "relegationProbability": 0.0,
       "positionProbabilities": [
-        0.082,
-        0.2706,
-        0.5028,
-        0.1176,
-        0.0232,
-        0.0038,
+        0.11,
+        0.302,
+        0.43,
+        0.112,
+        0.04,
+        0.006,
         0.0,
         0.0,
         0.0,
@@ -145,22 +145,22 @@
       "played": 7,
       "points": 16,
       "goalDifference": 8,
-      "expectedPoints": 68.536,
-      "expectedPosition": 4.3888,
-      "titleProbability": 0.0054,
-      "championsLeagueProbability": 0.6128,
+      "expectedPoints": 68.512,
+      "expectedPosition": 4.372,
+      "titleProbability": 0.004,
+      "championsLeagueProbability": 0.624,
       "relegationProbability": 0.0,
       "positionProbabilities": [
-        0.0054,
-        0.0314,
-        0.1228,
-        0.4532,
-        0.236,
-        0.1072,
-        0.0374,
-        0.0054,
-        0.0008,
-        0.0004,
+        0.004,
+        0.028,
+        0.122,
+        0.47,
+        0.226,
+        0.118,
+        0.028,
+        0.004,
+        0.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -181,24 +181,24 @@
       "played": 7,
       "points": 14,
       "goalDifference": 6,
-      "expectedPoints": 63.724,
-      "expectedPosition": 5.3636,
-      "titleProbability": 0.0006,
-      "championsLeagueProbability": 0.2424,
+      "expectedPoints": 63.666,
+      "expectedPosition": 5.35,
+      "titleProbability": 0.0,
+      "championsLeagueProbability": 0.248,
       "relegationProbability": 0.0,
       "positionProbabilities": [
-        0.0006,
-        0.0054,
-        0.0304,
-        0.206,
-        0.3368,
-        0.2554,
-        0.12,
-        0.0326,
-        0.009,
-        0.0032,
-        0.0004,
-        0.0002,
+        0.0,
+        0.008,
+        0.036,
+        0.204,
+        0.328,
+        0.25,
+        0.128,
+        0.04,
+        0.006,
+        0.0,
+        0.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -217,25 +217,25 @@
       "played": 3,
       "points": 6,
       "goalDifference": 1,
-      "expectedPoints": 60.893,
-      "expectedPosition": 5.9874,
-      "titleProbability": 0.0006,
-      "championsLeagueProbability": 0.132,
+      "expectedPoints": 61.308,
+      "expectedPosition": 5.890000000000001,
+      "titleProbability": 0.0,
+      "championsLeagueProbability": 0.156,
       "relegationProbability": 0.0,
       "positionProbabilities": [
-        0.0006,
-        0.0026,
-        0.014,
-        0.1148,
-        0.2358,
-        0.3096,
-        0.2034,
-        0.076,
-        0.0266,
-        0.0118,
-        0.0034,
-        0.001,
-        0.0004,
+        0.0,
+        0.002,
+        0.034,
+        0.12,
+        0.264,
+        0.27,
+        0.192,
+        0.074,
+        0.022,
+        0.016,
+        0.002,
+        0.004,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -253,26 +253,26 @@
       "played": 7,
       "points": 12,
       "goalDifference": 7,
-      "expectedPoints": 57.2954,
-      "expectedPosition": 6.7722,
+      "expectedPoints": 56.734,
+      "expectedPosition": 6.862,
       "titleProbability": 0.0,
-      "championsLeagueProbability": 0.0484,
+      "championsLeagueProbability": 0.036,
       "relegationProbability": 0.0,
       "positionProbabilities": [
         0.0,
-        0.0002,
-        0.0038,
-        0.0444,
-        0.1322,
-        0.228,
-        0.3462,
-        0.1398,
-        0.064,
-        0.026,
-        0.0104,
-        0.0038,
-        0.0008,
-        0.0004,
+        0.0,
+        0.002,
+        0.034,
+        0.106,
+        0.262,
+        0.338,
+        0.144,
+        0.06,
+        0.038,
+        0.012,
+        0.004,
+        0.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -289,27 +289,27 @@
       "played": 3,
       "points": 3,
       "goalDifference": -2,
-      "expectedPoints": 47.7936,
-      "expectedPosition": 9.334200000000001,
+      "expectedPoints": 47.894,
+      "expectedPosition": 9.309999999999999,
       "titleProbability": 0.0,
-      "championsLeagueProbability": 0.0032,
+      "championsLeagueProbability": 0.0,
       "relegationProbability": 0.0,
       "positionProbabilities": [
         0.0,
         0.0,
-        0.0002,
-        0.003,
-        0.01,
-        0.0368,
-        0.0946,
-        0.215,
-        0.206,
-        0.17,
-        0.1256,
-        0.086,
-        0.0398,
-        0.0114,
-        0.0016,
+        0.0,
+        0.0,
+        0.008,
+        0.038,
+        0.11,
+        0.198,
+        0.204,
+        0.196,
+        0.124,
+        0.07,
+        0.04,
+        0.012,
+        0.0,
         0.0,
         0.0,
         0.0
@@ -325,28 +325,28 @@
       "played": 6,
       "points": 7,
       "goalDifference": -7,
-      "expectedPoints": 47.4366,
-      "expectedPosition": 9.4922,
+      "expectedPoints": 47.184,
+      "expectedPosition": 9.646,
       "titleProbability": 0.0,
-      "championsLeagueProbability": 0.0014,
+      "championsLeagueProbability": 0.0,
       "relegationProbability": 0.0,
       "positionProbabilities": [
         0.0,
         0.0,
-        0.0002,
-        0.0012,
+        0.0,
+        0.0,
+        0.006,
+        0.03,
+        0.08,
+        0.198,
+        0.188,
+        0.158,
+        0.128,
+        0.154,
+        0.048,
         0.01,
-        0.0248,
-        0.0788,
-        0.2096,
-        0.2112,
-        0.1736,
-        0.1376,
-        0.0934,
-        0.0482,
-        0.0096,
-        0.0014,
-        0.0004,
+        0.0,
+        0.0,
         0.0,
         0.0
       ]
@@ -361,28 +361,28 @@
       "played": 5,
       "points": 8,
       "goalDifference": 0,
-      "expectedPoints": 46.3908,
-      "expectedPosition": 9.8092,
+      "expectedPoints": 46.178,
+      "expectedPosition": 9.828,
       "titleProbability": 0.0,
-      "championsLeagueProbability": 0.0004,
+      "championsLeagueProbability": 0.0,
       "relegationProbability": 0.0,
       "positionProbabilities": [
         0.0,
         0.0,
         0.0,
-        0.0004,
-        0.0026,
-        0.0228,
-        0.071,
-        0.1594,
-        0.1972,
-        0.1958,
-        0.1582,
-        0.1114,
-        0.0638,
-        0.0148,
-        0.0024,
-        0.0002,
+        0.0,
+        0.006,
+        0.01,
+        0.076,
+        0.18,
+        0.196,
+        0.166,
+        0.154,
+        0.124,
+        0.072,
+        0.016,
+        0.0,
+        0.0,
         0.0,
         0.0
       ]
@@ -397,29 +397,29 @@
       "played": 3,
       "points": 3,
       "goalDifference": -1,
-      "expectedPoints": 42.7772,
-      "expectedPosition": 10.892399999999999,
+      "expectedPoints": 43.186,
+      "expectedPosition": 10.742,
       "titleProbability": 0.0,
       "championsLeagueProbability": 0.0,
-      "relegationProbability": 0.0002,
+      "relegationProbability": 0.0,
       "positionProbabilities": [
         0.0,
         0.0,
         0.0,
         0.0,
-        0.0004,
-        0.006,
-        0.0262,
-        0.078,
-        0.13,
-        0.1646,
-        0.1942,
-        0.1932,
-        0.1366,
-        0.0622,
+        0.002,
         0.008,
-        0.0004,
-        0.0002,
+        0.02,
+        0.088,
+        0.154,
+        0.176,
+        0.196,
+        0.174,
+        0.114,
+        0.054,
+        0.012,
+        0.002,
+        0.0,
         0.0
       ]
     },
@@ -433,8 +433,8 @@
       "played": 7,
       "points": 7,
       "goalDifference": 1,
-      "expectedPoints": 41.9156,
-      "expectedPosition": 11.04,
+      "expectedPoints": 41.764,
+      "expectedPosition": 11.076,
       "titleProbability": 0.0,
       "championsLeagueProbability": 0.0,
       "relegationProbability": 0.0,
@@ -443,18 +443,18 @@
         0.0,
         0.0,
         0.0,
-        0.0012,
-        0.0036,
-        0.0182,
-        0.0664,
-        0.1118,
-        0.1654,
-        0.2044,
-        0.2086,
-        0.1562,
-        0.0526,
-        0.0106,
-        0.001,
+        0.0,
+        0.004,
+        0.022,
+        0.054,
+        0.118,
+        0.166,
+        0.216,
+        0.182,
+        0.176,
+        0.042,
+        0.012,
+        0.008,
         0.0,
         0.0
       ]
@@ -469,29 +469,29 @@
       "played": 7,
       "points": 6,
       "goalDifference": -4,
-      "expectedPoints": 37.8254,
-      "expectedPosition": 12.2932,
+      "expectedPoints": 38.092,
+      "expectedPosition": 12.236,
       "titleProbability": 0.0,
       "championsLeagueProbability": 0.0,
-      "relegationProbability": 0.0008,
+      "relegationProbability": 0.0,
       "positionProbabilities": [
         0.0,
         0.0,
         0.0,
         0.0,
         0.0,
-        0.0002,
-        0.004,
-        0.0166,
-        0.0398,
-        0.0708,
-        0.1346,
-        0.2142,
-        0.3212,
-        0.1486,
-        0.0428,
-        0.0064,
-        0.0008,
+        0.0,
+        0.006,
+        0.02,
+        0.046,
+        0.07,
+        0.134,
+        0.224,
+        0.298,
+        0.152,
+        0.044,
+        0.006,
+        0.0,
         0.0
       ]
     },
@@ -505,11 +505,11 @@
       "played": 6,
       "points": 5,
       "goalDifference": -4,
-      "expectedPoints": 31.4728,
-      "expectedPosition": 13.8604,
+      "expectedPoints": 31.272,
+      "expectedPosition": 13.92,
       "titleProbability": 0.0,
       "championsLeagueProbability": 0.0,
-      "relegationProbability": 0.009,
+      "relegationProbability": 0.014,
       "positionProbabilities": [
         0.0,
         0.0,
@@ -517,17 +517,17 @@
         0.0,
         0.0,
         0.0,
-        0.0002,
-        0.0012,
-        0.0028,
-        0.0154,
-        0.0256,
-        0.0668,
-        0.1684,
-        0.4628,
-        0.1992,
-        0.0486,
-        0.009,
+        0.0,
+        0.0,
+        0.006,
+        0.014,
+        0.03,
+        0.05,
+        0.156,
+        0.466,
+        0.218,
+        0.046,
+        0.014,
         0.0
       ]
     },
@@ -541,11 +541,11 @@
       "played": 3,
       "points": 0,
       "goalDifference": -9,
-      "expectedPoints": 26.4486,
-      "expectedPosition": 14.9966,
+      "expectedPoints": 26.64,
+      "expectedPosition": 14.968,
       "titleProbability": 0.0,
       "championsLeagueProbability": 0.0,
-      "relegationProbability": 0.0888,
+      "relegationProbability": 0.1,
       "positionProbabilities": [
         0.0,
         0.0,
@@ -555,15 +555,15 @@
         0.0,
         0.0,
         0.0,
-        0.0008,
-        0.0028,
-        0.0056,
-        0.0194,
-        0.0564,
-        0.178,
-        0.439,
-        0.2092,
-        0.0888,
+        0.0,
+        0.0,
+        0.004,
+        0.014,
+        0.082,
+        0.184,
+        0.442,
+        0.174,
+        0.1,
         0.0
       ]
     },
@@ -577,11 +577,11 @@
       "played": 3,
       "points": 1,
       "goalDifference": -6,
-      "expectedPoints": 21.037,
-      "expectedPosition": 16.097,
+      "expectedPoints": 20.92,
+      "expectedPosition": 16.088,
       "titleProbability": 0.0,
       "championsLeagueProbability": 0.0,
-      "relegationProbability": 0.3806,
+      "relegationProbability": 0.376,
       "positionProbabilities": [
         0.0,
         0.0,
@@ -594,13 +594,13 @@
         0.0,
         0.0,
         0.0,
-        0.0012,
-        0.0066,
-        0.0424,
-        0.1756,
-        0.3936,
-        0.3792,
-        0.0014
+        0.0,
+        0.01,
+        0.044,
+        0.17,
+        0.4,
+        0.376,
+        0.0
       ]
     },
     {
@@ -613,11 +613,11 @@
       "played": 3,
       "points": 1,
       "goalDifference": -4,
-      "expectedPoints": 19.0814,
-      "expectedPosition": 16.358,
+      "expectedPoints": 19.214,
+      "expectedPosition": 16.356,
       "titleProbability": 0.0,
       "championsLeagueProbability": 0.0,
-      "relegationProbability": 0.5206,
+      "relegationProbability": 0.51,
       "positionProbabilities": [
         0.0,
         0.0,
@@ -628,15 +628,15 @@
         0.0,
         0.0,
         0.0,
-        0.0002,
         0.0,
-        0.0008,
-        0.0016,
-        0.0172,
-        0.1194,
-        0.3402,
-        0.5202,
-        0.0004
+        0.0,
+        0.0,
+        0.004,
+        0.02,
+        0.102,
+        0.364,
+        0.51,
+        0.0
       ]
     },
     {
@@ -649,8 +649,8 @@
       "played": 3,
       "points": 0,
       "goalDifference": -12,
-      "expectedPoints": 4.0624,
-      "expectedPosition": 17.9982,
+      "expectedPoints": 4.114,
+      "expectedPosition": 18.0,
       "titleProbability": 0.0,
       "championsLeagueProbability": 0.0,
       "relegationProbability": 1.0,
@@ -671,8 +671,8 @@
         0.0,
         0.0,
         0.0,
-        0.0018,
-        0.9982
+        0.0,
+        1.0
       ]
     }
   ],
@@ -1445,32 +1445,13 @@
             "awayWin": 0.012769392912309652
           }
         ],
-        "seasonImpact": [
-          {
-            "outcome": "home",
-            "label": "Bayern Munich win",
-            "homeDelta": 0.0013333333333333253,
-            "awayDelta": -0.003933333333333344
-          },
-          {
-            "outcome": "draw",
-            "label": "Draw",
-            "homeDelta": -0.032,
-            "awayDelta": -0.06059999999999999
-          },
-          {
-            "outcome": "away",
-            "label": "1. FC Union Berlin win",
-            "homeDelta": -0.03866666666666667,
-            "awayDelta": -0.16393333333333332
-          }
-        ],
+        "seasonImpact": [],
         "uncertainty": {
           "normalizedEntropy": 0.07024344602038764,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -1568,9 +1549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.6460743342878507,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -1668,9 +1649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.3983320443732213,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -1764,32 +1745,13 @@
             "awayWin": 0.6160586766488305
           }
         ],
-        "seasonImpact": [
-          {
-            "outcome": "home",
-            "label": "Borussia Mönchengladbach win",
-            "homeDelta": -0.05546666666666667,
-            "awayDelta": 0.0
-          },
-          {
-            "outcome": "draw",
-            "label": "Draw",
-            "homeDelta": -0.022133333333333338,
-            "awayDelta": 0.0
-          },
-          {
-            "outcome": "away",
-            "label": "Mainz win",
-            "homeDelta": 0.00786666666666666,
-            "awayDelta": 0.0
-          }
-        ],
+        "seasonImpact": [],
         "uncertainty": {
           "normalizedEntropy": 0.9109716580217878,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -1883,32 +1845,13 @@
             "awayWin": 0.5946462483132033
           }
         ],
-        "seasonImpact": [
-          {
-            "outcome": "home",
-            "label": "Eintracht Frankfurt win",
-            "homeDelta": 0.0,
-            "awayDelta": -0.1783333333333334
-          },
-          {
-            "outcome": "draw",
-            "label": "Draw",
-            "homeDelta": 0.0,
-            "awayDelta": -0.1216666666666667
-          },
-          {
-            "outcome": "away",
-            "label": "SC Freiburg win",
-            "homeDelta": 0.0,
-            "awayDelta": -0.04166666666666674
-          }
-        ],
+        "seasonImpact": [],
         "uncertainty": {
           "normalizedEntropy": 0.6262700523999368,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -2006,9 +1949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9357405764542179,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -2131,9 +2074,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8538688018843087,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -2231,9 +2174,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8164628864499339,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -2356,9 +2299,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.11786470851410408,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -2456,9 +2399,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7915699630233501,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -2556,9 +2499,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.4575927089170809,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -2656,9 +2599,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9363422059683737,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -2806,9 +2749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8661088475640863,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -2906,9 +2849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.4237296775935876,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -3031,9 +2974,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.4607647848407371,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -3131,9 +3074,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.19327148750465653,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -3256,9 +3199,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7794802726849835,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -3356,9 +3299,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8105548763235328,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -3481,9 +3424,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8726283178418757,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -3581,9 +3524,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9016152421460258,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -3681,9 +3624,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.6647378543830188,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -3781,9 +3724,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9489851658059845,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -3881,9 +3824,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7419625938260604,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -4006,9 +3949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.055863418014881386,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -4156,9 +4099,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8763732115817098,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -4256,9 +4199,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8788241536856225,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -4356,9 +4299,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8484778931919167,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -4456,9 +4399,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.964066580399559,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -4581,9 +4524,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9786054880815193,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -4681,9 +4624,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7897521303760424,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -4781,9 +4724,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.859826418257678,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -4906,9 +4849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8967470772205481,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -5006,9 +4949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.1442649999723965,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -5106,9 +5049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.4761730100193759,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -5206,9 +5149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8074523521259043,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -5306,9 +5249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8637647122388548,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -5406,9 +5349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9038798516851727,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -5531,9 +5474,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9306850474019818,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -5656,9 +5599,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.05245066207467106,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -5756,9 +5699,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8932087036916248,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -5881,9 +5824,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.6553934287099821,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -5981,9 +5924,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.5627990660967739,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -6081,9 +6024,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.6107834209328883,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -6181,9 +6124,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9184383403827329,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -6281,9 +6224,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7190338281623212,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -6381,9 +6324,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9553543691615047,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -6481,9 +6424,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.5146272222703315,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -6581,9 +6524,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.2278426508271361,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -6681,9 +6624,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8149350990032733,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -6781,9 +6724,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8043765516260379,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -6881,9 +6824,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.586461117183174,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -6981,9 +6924,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.033712363804527266,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -7081,9 +7024,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9044553542583076,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -7181,9 +7124,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9546952353969576,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -7281,9 +7224,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.5544619088467732,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -7381,9 +7324,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.6136380523347849,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -7506,9 +7449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.29497507112487753,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -7606,9 +7549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.44150819159723453,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -7706,9 +7649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.41813942517312913,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -7806,9 +7749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9458811765534615,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -7906,9 +7849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.39814225962436117,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -8006,9 +7949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8966464580786666,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -8106,9 +8049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.2935149042916334,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -8206,9 +8149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.819589959716195,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -8306,9 +8249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8450760349016944,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -8406,9 +8349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.602163865740092,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -8506,9 +8449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.6762397945872122,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -8606,9 +8549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9124841395044514,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -8706,9 +8649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.46537303292930216,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -8806,9 +8749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.682459561896761,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -8906,9 +8849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9393118987257076,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -9006,9 +8949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8800538110343503,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -9106,9 +9049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9348250683377187,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -9206,9 +9149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.6532764153276451,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -9306,9 +9249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9871092198393198,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -9406,9 +9349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.776364013967555,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -9506,9 +9449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8131832230005673,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -9606,9 +9549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.4837387822865419,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -9706,9 +9649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.38761260429620487,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -9806,9 +9749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.944204108301943,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -9906,9 +9849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.38930050555419704,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -10006,9 +9949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.03694129128179798,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -10106,9 +10049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9860159131908036,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -10206,9 +10149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9020811847518764,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -10306,9 +10249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.5475002948737424,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -10406,9 +10349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.6546243223596659,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -10506,9 +10449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.6660969681371484,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -10606,9 +10549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7476141579073291,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -10706,9 +10649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8319428582977799,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -10806,9 +10749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8766250821509299,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -10906,9 +10849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.3417006652695117,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -11006,9 +10949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.12928661200514743,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -11106,9 +11049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8732868863126583,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -11206,9 +11149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8390681352867548,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -11306,9 +11249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.01513492973241864,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -11406,9 +11349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9423922702939335,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -11506,9 +11449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9859383449612608,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -11606,9 +11549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.1515234647542743,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -11706,9 +11649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8234160072018427,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -11806,9 +11749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8825289291068188,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -11906,9 +11849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8868772776220586,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -12006,9 +11949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9364284133010885,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -12106,9 +12049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8506171938233663,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -12206,9 +12149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9600744985013965,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -12306,9 +12249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.026296108096774358,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -12406,9 +12349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9318240431122754,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -12506,9 +12449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8887033835589928,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -12606,9 +12549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8770797316971941,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -12706,9 +12649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7071876041038206,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -12806,9 +12749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7391163075907897,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -12906,9 +12849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.5868881974528612,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -13006,9 +12949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7099317881258274,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -13106,9 +13049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9380617828844375,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -13206,9 +13149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.591989604888982,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -13306,9 +13249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8206947291648594,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -13406,9 +13349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.1385822320032884,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -13506,9 +13449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.5171718240471868,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -13606,9 +13549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7449100263889131,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -13706,9 +13649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8996917542100603,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -13806,9 +13749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.43051698752534495,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -13906,9 +13849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.4241877653104594,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -14006,9 +13949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8488732454595762,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -14106,9 +14049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.19970955470308105,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -14206,9 +14149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9786492868529587,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -14306,9 +14249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.4829545058222669,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -14406,9 +14349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7046067343278654,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -14506,9 +14449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.4628289872813366,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -14606,9 +14549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.4491073273405019,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -14706,9 +14649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9683500165330493,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -14806,9 +14749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8995451173075912,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -14906,9 +14849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9437132084909226,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -15006,9 +14949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7123216989877507,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -15106,9 +15049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.16949335823720596,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -15206,9 +15149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9710607702113543,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -15306,9 +15249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.2771848635782212,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -15406,9 +15349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.6379369891895413,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -15506,9 +15449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9317241770084785,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -15606,9 +15549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7006784817638756,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -15706,9 +15649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.435283118341028,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -15806,9 +15749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9855185569754045,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -15906,9 +15849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7615291789915599,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -16006,9 +15949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7244057906285626,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -16106,9 +16049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.4401411077149152,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -16206,9 +16149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7967342265307384,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -16306,9 +16249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.17229875500147715,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -16406,9 +16349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.27516995130230254,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -16506,9 +16449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9162254083603665,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -16606,9 +16549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.6990394864472906,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -16706,9 +16649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.5703219424337586,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -16806,9 +16749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.2406228115318265,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -16906,9 +16849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.2129629110212461,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -17006,9 +16949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9755679874126697,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -17106,9 +17049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9681541517159327,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -17206,9 +17149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9583959707333026,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -17306,9 +17249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8258902685775513,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -17406,9 +17349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7306315549652515,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -17506,9 +17449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8379453684762647,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -17606,9 +17549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7156503968330137,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -17706,9 +17649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8913467339776477,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -17806,9 +17749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.10545452893038273,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -17906,9 +17849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9864739819944118,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -18006,9 +17949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.5900905259177918,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -18106,9 +18049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.26304786580575834,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -18206,9 +18149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9011607745751629,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -18306,9 +18249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9934049570661774,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -18406,9 +18349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9478636353215202,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -18506,9 +18449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7392936502193949,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -18606,9 +18549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9460715500129899,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -18706,9 +18649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9918785263554224,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -18806,9 +18749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9730810316140959,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -18906,9 +18849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.6957226015252566,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -19006,9 +18949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.1437773027029731,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -19106,9 +19049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8553843956230579,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -19206,9 +19149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9324180436184181,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -19306,9 +19249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9573765318107547,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -19406,9 +19349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9064831827912397,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -19506,9 +19449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8972076292962669,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -19606,9 +19549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.777563769674617,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -19706,9 +19649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.24392845471186292,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -19806,9 +19749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7267824011152085,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -19906,9 +19849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9517760212979497,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -20006,9 +19949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9589235634325515,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -20106,9 +20049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9794181505324351,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -20206,9 +20149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.977384126617803,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -20306,9 +20249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9684136358692418,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -20406,9 +20349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.6815293877999306,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -20506,9 +20449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.558417638953143,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -20606,9 +20549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.3377206763061311,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -20706,9 +20649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7264874737459627,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -20806,9 +20749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.1286186777386838,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -20906,9 +20849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7291277936407214,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -21006,9 +20949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8551238765917236,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -21106,9 +21049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9658167176417412,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -21206,9 +21149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7060201884854205,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -21306,9 +21249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.5089752653039736,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -21406,9 +21349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.3440206804377215,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -21506,9 +21449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7179094373964158,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -21606,9 +21549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.34500620896810563,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -21706,9 +21649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.6414613948571276,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -21806,9 +21749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.4535541947057847,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -21906,9 +21849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7972128861907487,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -22006,9 +21949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7406286927832104,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -22106,9 +22049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7916890151424019,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -22206,9 +22149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.332588856479112,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -22306,9 +22249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9577680640058076,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -22406,9 +22349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9434531266481174,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -22506,9 +22449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.012509362513190252,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -22606,9 +22549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9761251994130704,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -22706,9 +22649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7940756278250684,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -22806,9 +22749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9866025389315296,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -22906,9 +22849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.942560677898487,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -23006,9 +22949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.4829670286076145,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -23106,9 +23049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.536138392099035,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -23206,9 +23149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9801316045127463,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -23306,9 +23249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.4425516943365971,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -23406,9 +23349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.599014127677831,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -23506,9 +23449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.6455393359266409,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -23606,9 +23549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7156261131220545,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -23706,9 +23649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.5638209475391878,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -23806,9 +23749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.5780938280495901,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -23906,9 +23849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8118255346167655,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -24006,9 +23949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7953306608052608,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -24106,9 +24049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.47208683892444614,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -24206,9 +24149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.376479965215161,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -24306,9 +24249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7676405970467404,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -24406,9 +24349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7048127359743439,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -24506,9 +24449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7076013209956115,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -24606,9 +24549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.6876974126238109,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -24706,9 +24649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.587660728471232,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -24806,9 +24749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.5397346382263314,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -24906,9 +24849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.5067776185228072,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -25006,9 +24949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.08447542084419526,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -25106,9 +25049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.993759547587537,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -25206,9 +25149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.943108960224603,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -25306,9 +25249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.997425316169473,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -25406,9 +25349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9375242315155629,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -25506,9 +25449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.724135280580573,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -25606,9 +25549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9633421264365049,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -25706,9 +25649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.6588433362210458,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -25806,9 +25749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9501773832042191,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -25906,9 +25849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.3723069852144645,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -26006,9 +25949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.17989410742577144,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -26106,9 +26049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.06561168540970977,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -26206,9 +26149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8486520635758044,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -26306,9 +26249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.44014109305769206,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -26406,9 +26349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9284918073029479,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -26506,9 +26449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9675766496162284,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -26606,9 +26549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9396325219179397,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -26706,9 +26649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.03844427841345059,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -26806,9 +26749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9736562752154501,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -26906,9 +26849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.3010667198409423,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -27006,9 +26949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7348253200277093,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -27106,9 +27049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.949139698148391,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -27206,9 +27149,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9524414956708201,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -27306,9 +27249,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7872012678470156,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -27406,9 +27349,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9571906059687146,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -27506,9 +27449,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.5284789768545354,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -27606,9 +27549,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.009290651083413096,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -27706,9 +27649,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8005465319057874,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -27806,9 +27749,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.9727804681013549,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -27906,9 +27849,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7961593389016792,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -28006,9 +27949,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.7237649439300718,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -28106,9 +28049,9 @@
         "uncertainty": {
           "normalizedEntropy": 0.8401423486679676,
           "calibration": {
-            "status": "well_calibrated",
-            "error": 0.03385496149931671,
-            "sample_size": 349
+            "status": "not_available",
+            "error": null,
+            "sample_size": null
           }
         }
       }
@@ -28124,7 +28067,7 @@
       "Bradley-Terry Davidson comparison",
       "Scoreline Monte Carlo season simulation"
     ],
-    "evaluation": "Rolling backtest over 349 matches: RPS 0.196, log loss 0.970.",
+    "evaluation": null,
     "assumptions": [
       "Standings use: points, goal_difference, goals_for, head_to_head_points, head_to_head_away_goals, away_goals.",
       "Cup winners and UEFA performance places can change the final allocation."
