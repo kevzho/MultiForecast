@@ -2,7 +2,7 @@
   "kind": "domestic-league-forecast",
   "schemaVersion": "1.0.0",
   "artifactVersion": "2026.1",
-  "status": "stale",
+  "status": "ready",
   "isDemo": false,
   "disclaimer": "Forecast probabilities are model estimates, not guarantees.",
   "competition": {
@@ -13,7 +13,7 @@
     "code": "E0"
   },
   "season": "2026/27",
-  "generatedAt": "2026-12-09T07:12:37.255074+00:00",
+  "generatedAt": "2026-12-09T22:31:21.583337+00:00",
   "model": {
     "name": "dixon_coles",
     "version": "2026.1",
