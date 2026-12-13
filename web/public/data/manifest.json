@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "artifactVersion": "2026.1",
-  "generatedAt": "2026-12-13T01:41:52.637577+00:00",
+  "generatedAt": "2026-12-13T02:58:05.697308+00:00",
   "leagues": [
     {
       "id": "premier_league",
@@ -14,7 +14,7 @@
       "expectedTeams": 20,
       "status": "ready",
       "dataUrl": "/data/premier_league.json",
-      "generatedAt": "2026-12-13T01:42:12.626744+00:00",
+      "generatedAt": "2026-12-13T02:58:10.308254+00:00",
       "note": "Cup winners and UEFA performance places can change the final allocation."
     },
     {
@@ -28,7 +28,7 @@
       "expectedTeams": 20,
       "status": "ready",
       "dataUrl": "/data/serie_a.json",
-      "generatedAt": "2026-12-13T01:42:37.173754+00:00",
+      "generatedAt": "2026-12-13T02:58:15.591447+00:00",
       "note": "Title and relegation ties may require a playoff; cup winners and UEFA performance places can change the allocation."
     },
     {
@@ -42,7 +42,7 @@
       "expectedTeams": 18,
       "status": "ready",
       "dataUrl": "/data/ligue_1.json",
-      "generatedAt": "2026-12-13T01:43:00.435893+00:00",
+      "generatedAt": "2026-12-13T02:58:20.549924+00:00",
       "note": "Cup winners and UEFA performance places can change the final allocation."
     },
     {
@@ -56,7 +56,7 @@
       "expectedTeams": 20,
       "status": "ready",
       "dataUrl": "/data/la_liga.json",
-      "generatedAt": "2026-12-13T01:43:22.515746+00:00",
+      "generatedAt": "2026-12-13T02:58:25.604631+00:00",
       "note": "Cup winners and UEFA performance places can change the final allocation."
     },
     {
@@ -70,7 +70,7 @@
       "expectedTeams": 18,
       "status": "ready",
       "dataUrl": "/data/bundesliga.json",
-      "generatedAt": "2026-12-13T01:43:43.997130+00:00",
+      "generatedAt": "2026-12-13T02:58:30.324747+00:00",
       "note": "Cup winners and UEFA performance places can change the final allocation."
     }
   ],
